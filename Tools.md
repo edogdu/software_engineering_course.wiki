@@ -1,5 +1,3 @@
-# Tools
-
 ## Diagram Tools
 
 * Pencil and paper, then take a picture with your phone.
