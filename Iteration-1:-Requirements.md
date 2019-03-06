@@ -30,5 +30,5 @@ Submission
 4. For UI sketches, you can scan them in if drawn by hand, or you can use a tool. All that matters is that they are easy to read. Some good UI prototyping tools are listed on the course [tools page](https://github.com/edogdu/software_engineering_course/wiki/Tools).
 
 Examples: (use case model is missing)
-* 2018 Group 21: Scalez (full project also available for viewing including project boards, changelog, etc)
-* 2018 Group 3: RHYM (full project also available for viewing including project boards, changelog, etc)
+* 2018 Group 21: [Scalez](https://github.com/jhu-oose/2018-group-21/wiki) (full project [also available for viewing](https://github.com/jhu-oose/2018-group-21) including project boards, changelog, etc)
+* 2018 Group 3: [RHYM](https://github.com/jhu-oose/2018-group-3/wiki) (full project [also available for viewing](https://github.com/jhu-oose/2018-group-3) including project boards, changelog, etc)
