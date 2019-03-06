@@ -20,7 +20,7 @@ project proposals discussion, when you have your group, with your group name, al
 
 Week 5:
 ### Iteration 1: Requirements
-Give an analysis of the requirements your project must meet for it to fulfill its intended function. The main things you need to produce are feature lists and UI sketches.
+Give an analysis of the requirements your project must meet for it to fulfill its intended function. The main things you need to produce are feature lists, UML use case model, and UI sketches.
 
 Week 7:
 ### Iteration 2: Design Proposal and Framework Prototyping
