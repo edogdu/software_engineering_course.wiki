@@ -8,7 +8,7 @@ Components of your group's submission must include the following. Structure your
 
 1. Include your names, group number, and project title.
 2. Begin with a **Vision Statement** summarizing your project
-*. sdfsdf
+2.5. sdfsdf
 3. Write a **Feature List**, to help flesh out the vision statement. Features you will leave for later iterations mark as extended features. If the domain the project is working over is something not common knowledge, include a **Domain Analysis** along with your features -- [Domain analysis is covered here](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml#domain-modeling).
 4. Include **UI Sketches** (aka storyboards/mocks) of key UI elements to help express your vision. If it is a phone app you are encouraged to use one of the many nice storyboarding tools for this. Focus on the non-trivial aspects of the app, not the obvious features such as login or change password.
 5. **Key use-cases** You don't need to write a long list of use-cases; instead we want use-cases only for complex multi-step processes which are not obvious from the UI sketches. For example, "login" in most applications is a self-explanatory process so you do not need to make a use-case for it. Also if your storyboards/mocks clearly show the stepwise sequence there is no need to repeat that information in a use-case. If you don't have any key use-cases it is a sign your project is too data-centric: it has no interesting algorithms in it.
