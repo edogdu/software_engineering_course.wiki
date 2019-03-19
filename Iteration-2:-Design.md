@@ -6,7 +6,7 @@ Start with your requirements document (copy it over). Update it based on the fee
 
 Your document needs to include all of the following components, in sections/subsections named as **the boldface** below.
 
-1. Give your names, group number, and project title at the top.
+1. Give group information (group name, team, project title, etc.) at the top.
 2. Copy over and update the **Vision Statement**, **Features list**, and **UI sketches** from iteration 1 to reflect your improved understanding of where the project is headed. Additionally modify your feature list to identify **key features** of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
 3. The **Use-cases** again - if they were good and did not change just copy them over from iteration 1. Otherwise, revise as needed. As in the previous iteration, you only need to give use-cases for non-trivial sequences of events that are not already clear from the UI sketches or other information.
 4. **UML Class diagrams** of your design.
