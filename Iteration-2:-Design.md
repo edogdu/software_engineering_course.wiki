@@ -9,15 +9,14 @@ Your document needs to include all of the following components, in sections/subs
 1. Give your names, group number, and project title at the top.
 2. Copy over and update the **Vision Statement**, **Features list**, and **UI sketches** from iteration 1 to reflect your improved understanding of where the project is headed. Additionally modify your feature list to identify **key features** of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
 3. The **Use-cases** again - if they were good and did not change just copy them over from iteration 1. Otherwise, revise as needed. As in the previous iteration, you only need to give use-cases for non-trivial sequences of events that are not already clear from the UI sketches or other information.
-Carefully document any Interfaces internal to your application. For example if you are using a RESTful server, give full documentation of all endpoints. See the Spotify API endpoint documentation for an example of well-documented endpoints; the Todo example of lecture and the first homework are other examples of endpoint documentation. The happy path method is to use Postman to specify your API as we did in the TODO app and the first assignment; later you can turn your specification into tests.
-UML Class diagrams of your design.
-The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
-You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. The design lecture notes give examples and list the features of UML you need to use.
-The diagram(s) should be reasonably complete in that associations and actions (aka methods) alluded to in the use-cases/storyboards should be shown in the diagram.
-Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
-Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
-UI designs are very much dependent on the framework used, and you likely will not need to diagram the front-end.
-Describe the Architecture: give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
+4. **UML Class diagrams** of your design.
+* The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
+* You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. The design lecture notes give examples and list the features of UML you need to use.
+* The diagram(s) should be reasonably complete in that associations and actions (aka methods) alluded to in the use-cases/storyboards should be shown in the diagram.
+* Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
+* Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
+* UI designs are very much dependent on the framework used, and you likely will not need to diagram the front-end.
+5. Describe the Architecture: give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 Include an architecture overview paragraph so we can see you have a basic understanding of the components and how they will interact.
 Include a picture of how your stack will appear in deployment if it is not standard.
 List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
