@@ -9,5 +9,6 @@ Welcome to Software Engineering Course GitHub pages.
 * [Projects](https://github.com/edogdu/software_engineering_course/wiki/Projects)
  
   * [Iteration 1: Requirements](https://github.com/edogdu/software_engineering_course/wiki/Iteration-1:-Requirements)
+  * [Iteration 2: Design](https://github.com/edogdu/software_engineering_course/wiki/Iteration-2:-Design)
 
 * [Tools](https://github.com/edogdu/software_engineering_course/wiki/Tools)
