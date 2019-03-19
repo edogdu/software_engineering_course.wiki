@@ -1,4 +1,4 @@
-## PROJECT ITERATION 2: DESIGN
+(Adapted from http://pl.cs.jhu.edu/oose/index.shtml)
 
 In this iteration you are refining your initial requirements and starting to code.
 
