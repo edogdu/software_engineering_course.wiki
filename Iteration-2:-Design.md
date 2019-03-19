@@ -36,5 +36,5 @@ As with requirements, make a GitHub wiki page called **_Iteration 2: Design_** w
 * 2018 Group 21: [Scalez](https://github.com/jhu-oose/2018-group-21/wiki) (full project [also available for viewing](https://github.com/jhu-oose/2018-group-21) including project boards, changelog, etc)
 * 2018 Group 3: [RHYM](https://github.com/jhu-oose/2018-group-3/wiki) (full project [also available for viewing](https://github.com/jhu-oose/2018-group-3) including project boards, changelog, etc)
 
-Reading
-* [UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
+### Reading
+* [UML Class Diagram by Ambler](http://agilemodeling.com/artifacts/classDiagram.htm)
