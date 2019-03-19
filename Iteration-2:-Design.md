@@ -4,7 +4,7 @@ In this iteration you are refining your initial requirements and starting to cod
 
 Start with your requirements document (copy it over). Update it based on the feedback received from your requirements document, and include the explicit new refinements listed below as well.
 
-Your document needs to include all of the following components, in sections/subsections named as **the boldface ** below.
+Your document needs to include all of the following components, in sections/subsections named as **the boldface** below.
 
 1. Give your names, group number, and project title at the top.
 2. Copy over and update the **Vision Statement**, **Features list**, and **UI sketches** from iteration 1 to reflect your improved understanding of where the project is headed. Additionally modify your feature list to identify **key features** of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
