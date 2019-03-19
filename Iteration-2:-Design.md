@@ -30,4 +30,4 @@ Please add a sentence or two to the wiki under this heading describing your init
 
 ### Posting Instructions
 
-As with requirements, make a GitHub wiki page called _Iteration 2: Design_ which includes the above information.
+As with requirements, make a GitHub wiki page called **_Iteration 2: Design_** which includes the above information.
