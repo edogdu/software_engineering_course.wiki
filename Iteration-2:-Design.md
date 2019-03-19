@@ -31,3 +31,10 @@ Please add a sentence or two to the wiki under this heading describing your init
 ### Posting Instructions
 
 As with requirements, make a GitHub wiki page called **_Iteration 2: Design_** which includes the above information.
+
+### Examples: (check Design pages)
+* 2018 Group 21: [Scalez](https://github.com/jhu-oose/2018-group-21/wiki) (full project [also available for viewing](https://github.com/jhu-oose/2018-group-21) including project boards, changelog, etc)
+* 2018 Group 3: [RHYM](https://github.com/jhu-oose/2018-group-3/wiki) (full project [also available for viewing](https://github.com/jhu-oose/2018-group-3) including project boards, changelog, etc)
+
+Reading
+* [UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
