@@ -1,9 +1,9 @@
 Requirements Analysis Document
 1. Introduction
-  1.1 Purpose of the system
-  1.2 Scopeofthesystem
-  1.3 Objectivesandsuccesscriteriaoftheproject 1.4 Definitions,acronyms,andabbreviations 1.5 References
-  1.6 Overview
+  1. Purpose of the system
+  2. Scopeofthesystem
+  3. Objectivesandsuccesscriteriaoftheproject 1.4 Definitions,acronyms,andabbreviations 1.5 References
+  4. Overview
 2. Current system
 3. Proposed system
 3.1 Overview
