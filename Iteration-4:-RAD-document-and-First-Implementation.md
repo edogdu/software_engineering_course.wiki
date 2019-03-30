@@ -1,22 +1,28 @@
 Requirements Analysis Document
 1. Introduction
-  1. Purpose of the system
-  2. Scopeofthesystem
-  3. Objectivesandsuccesscriteriaoftheproject 1.4 Definitions,acronyms,andabbreviations 1.5 References
-  4. Overview
+   1. Purpose of the system
+   2. Scope of the system
+   3. Objectives and success criteria of the project
+   4. Definitions, acronyms, and abbreviations
+   5. References
+   6. Overview
 2. Current system
 3. Proposed system
-3.1 Overview
-3.2 Functionalrequirements
-3.3 Nonfunctionalrequirements
-3.3.1 Usability
-3.3.2 Reliability 3.3.3 Performance 3.3.4 Supportability 3.3.5 Implementation 3.3.6 Interface
-3.3.7 Packaging
-3.3.8 Legal
-3.4 Systemmodels
-3.4.1 Scenarios
-3.4.2 Use case model
-3.4.3 Object model
-3.4.4 Dynamic model
-3.4.5 User interface—navigational paths and screen mock-ups
+   1. Overview
+   2. Functional requirements
+   3. Non functional requirements
+      1. Usability
+      2. Reliability
+      3. Performance
+      4. Supportability
+      5. Implementation
+      6. Interface
+      7. Packaging
+      8. Legal
+   4. System models
+      1. Scenarios
+      2. Use case model
+      3. Object model
+      4. Dynamic model
+      5. User interface—navigational paths and screen mock-ups
 4. Glossary
