@@ -26,3 +26,5 @@ Requirements Analysis Document
       4. Dynamic model
       5. User interface—navigational paths and screen mock-ups
 4. Glossary
+
+_Reference. Chapter 4 of OOSE textbook_
