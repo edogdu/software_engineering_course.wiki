@@ -1,4 +1,8 @@
-## Requirements Analysis Document
+## To do:
+1. Complete RAD document (below)
+2. Start first implementation
+
+## Requirements Analysis Document (RAD)
 1. Introduction
    1. Purpose of the system
    2. Scope of the system
