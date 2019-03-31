@@ -1,6 +1,8 @@
 ## To do:
 1. Complete RAD document (below)
 2. Start first implementation
+   1. Actively use GitHub for (a) source code development, (b) project management, (c) issue resolution,
+   2. Update wiki pages for requirement and design changes during development.
 
 ## Requirements Analysis Document (RAD)
 1. Introduction
