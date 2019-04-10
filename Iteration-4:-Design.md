@@ -1,6 +1,6 @@
 ## To do:
-1. Complete SDD document (below)
-2. Continue implementation
+1. Complete SDD document (below) and submit a PDF copy to **webonline**,
+2. Continue implementation,
    1. Actively use GitHub for (a) source code development, (b) project management, (c) issue resolution,
    2. Update wiki pages for requirement and design changes during development.
    3. Make sure that your design and implementation are synced.
