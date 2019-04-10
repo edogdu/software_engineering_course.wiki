@@ -24,4 +24,4 @@
 4. Subsystem services
 - Glossary
 
-_Reference. Chapter 7 of OOSE textbook_
+_Reference. Chapter 7 of OOSE textbook, especially 7.6 ARENA Case Study_
