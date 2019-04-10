@@ -23,3 +23,5 @@
    7. Boundary conditions
 4. Subsystem services
 - Glossary
+
+_Reference. Chapter 4 of OOSE textbook_
