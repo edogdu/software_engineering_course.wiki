@@ -24,4 +24,4 @@
 4. Subsystem services
 - Glossary
 
-_Reference. Chapter 4 of OOSE textbook_
+_Reference. Chapter 7 of OOSE textbook_
