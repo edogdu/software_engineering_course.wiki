@@ -10,8 +10,9 @@ First update your wiki pages at your project github area. The first page at wiki
 6. **presentation.pdf**: Project presentation slides.
 
 Project presentation outline:
-* Application description (1 slide)
 * Team (1 slide)
+* Application short description (1 slide)
+* Functional requirements (1 slide) (all should be done by the software)
 * Use case model (1 slide)
 * Subsystems (1 slide)
 * Class diagram (1 slide)
