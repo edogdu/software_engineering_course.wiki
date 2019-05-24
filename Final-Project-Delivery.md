@@ -9,6 +9,18 @@ First update your wiki pages at your project github area. The first page at wiki
 5. **project_name.rar**: All the source code and data compressed.
 6. **presentation.pdf**: Project presentation slides.
 
+Project presentation outline:
+* Application description (1 slide)
+* Team (1 slide)
+* Use case model (1 slide)
+* Subsystems (1 slide)
+* Class diagram (1 slide)
+* Data management (1 slide)
+* GitHub (1 slide): source code structure, who developed what.
+* Demo (of your software)
+
+Reserve 7-8 minutes for slides and 7-8 minutes for demo, a total of 15 minutes.
+
 
 
 
