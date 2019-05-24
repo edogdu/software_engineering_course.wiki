@@ -7,6 +7,8 @@ First update your wiki pages at your project github area. The first page at wiki
 3. **installation.pdf**: In this document you will report the following: Cover; Introduction (short description of the project); Software (list the modules/programs, their purpose and report which team members developed those parts as a table); Installation Instructions (explain the steps for how to install and run the system)
 4. **user_manual.pdf**: A document detailing how the software should be used.
 5. **project_name.rar**: All the source code and data compressed.
+6. **presentation.pdf**: Project presentation slides.
+
 
 
 
