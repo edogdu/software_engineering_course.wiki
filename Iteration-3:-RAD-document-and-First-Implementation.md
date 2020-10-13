@@ -38,4 +38,5 @@ _Reference. Chapter 4 of OOSE textbook_
 References:
 
 - [Use Case Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf)
+- [Object/Domain Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/DomainModel-UML_short.pdf)
 - [Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf)
