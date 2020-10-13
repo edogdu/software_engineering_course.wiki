@@ -29,7 +29,7 @@
       1. Scenarios
       2. Use case model ([Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf))
       3. Object model
-      4. Dynamic model
+      4. Dynamic model ([Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf))
       5. User interface—navigational paths and screen mock-ups
 4. Glossary
 
