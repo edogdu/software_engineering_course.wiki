@@ -27,7 +27,7 @@
       8. Legal
    4. System models
       1. Scenarios
-      2. Use case model
+      2. Use case model ([Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf))
       3. Object model
       4. Dynamic model
       5. User interface—navigational paths and screen mock-ups
