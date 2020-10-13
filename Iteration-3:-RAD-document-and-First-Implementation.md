@@ -27,10 +27,15 @@
       8. Legal
    4. System models
       1. Scenarios
-      2. Use case model ([Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf))
+      2. Use case model 
       3. Object model
-      4. Dynamic model ([Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf))
+      4. Dynamic model
       5. User interface—navigational paths and screen mock-ups
 4. Glossary
 
 _Reference. Chapter 4 of OOSE textbook_
+
+References:
+
+- [Use Case Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf)
+- [Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf)
